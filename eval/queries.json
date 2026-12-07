@@ -1,0 +1,15 @@
+{
+  "_note": "Hand-labeled BEFORE tuning the ranker or threshold. 'relevant' lists catalog item ids a reasonable person would accept as a match. Paraphrases deliberately avoid the words used in item names/descriptions.",
+  "queries": [
+    {"query": "edit photos and use maps without internet", "relevant": ["in-photo-lumen", "in-maps-atlas", "in-photo-filters"]},
+    {"query": "make my pictures look nicer", "relevant": ["in-photo-lumen", "in-photo-filters"]},
+    {"query": "find my way around a new city with no data plan", "relevant": ["in-maps-atlas", "in-metro"]},
+    {"query": "learn to play guitar", "relevant": ["in-guitar"]},
+    {"query": "something to help me fall asleep", "relevant": ["in-sleep"]},
+    {"query": "stop procrastinating while studying", "relevant": ["in-focus", "in-flashcards"]},
+    {"query": "what is in the night sky tonight", "relevant": ["in-stars"]},
+    {"query": "keep track of money with roommates", "relevant": ["in-budget"]},
+    {"query": "get fit at home without equipment", "relevant": ["in-workout"]},
+    {"query": "mark up lecture slides for class", "relevant": ["in-pdf"]}
+  ]
+}
